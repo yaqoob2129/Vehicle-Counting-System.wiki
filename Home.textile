@@ -1,0 +1,7 @@
+Welcome to the Vehicle-Counting-System wiki!
+This is the first week of our project Implementation.
+In this week I am setting Environment for the python code in which I have install anaconda an install libraries like.
+**1. numpy.**
+**2. OpenCV.**
+and downloaded the dataset for model training.
+and my other group member (Ubaid Ur Rehman) have designed a web page for the result showing of vehicle counting.
